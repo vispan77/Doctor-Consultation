@@ -13,6 +13,7 @@ const patientRouter = require("./Routes/patientRouter");
 const passportLib = require("passport");
 const passport = require('./config/passport');
 const appointmentRouter = require("./Routes/appointmentRouter");
+const paymentRouter = require("./Routes/payment");
 
 
 
@@ -46,6 +47,7 @@ app.use("/api/auth", authRouter);
 app.use("/api/doctor", doctorRouter);
 app.use("/api/patient", patientRouter);
 app.use("/api/appointment", appointmentRouter);
+app.use("/api/payment", paymentRouter);
 
 
 
